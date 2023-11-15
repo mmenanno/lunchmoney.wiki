@@ -1,5 +1,15 @@
 Asset calls were made in reference to the [LunchMoney Developer documentation for Assets](https://lunchmoney.dev/#assets).
 
+## Assets Object
+The [LunchMoney::Asset Object](https://github.com/halorrr/lunchmoney-ruby/blob/main/lib/lunchmoney/assets/asset.rb) is implemented with a few validations based on the developer documentation.
+
+1. `type_name` must be one of the [valid type names](https://lunchmoney.dev/#assets-object) for this field
+2. `subtype_name` must be one of the [valid subtype names](https://lunchmoney.dev/#assets-object) for this field
+3. `balance_as_of` must be in ISO 8601 extended format
+4. `created_at ` must be in ISO 8601 extended format
+
+Like all `LunchMoney::DataObject` descendants, this class can be serialized into a hash with the `.serialize` method, and optionally have the keys symbolized with `.serialize(symbolize_keys: true)`.
+
 ## Get All Assets
 
 You can get all assets using the `assets` method:
