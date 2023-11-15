@@ -1,1 +1,1 @@
-Welcome to the lunchmoney-ruby wiki!
+This gem was developed using the [LunchMoney Developer documentation](https://lunchmoney.dev/) and testing, to try and add typing and safety validations wherever possible.
